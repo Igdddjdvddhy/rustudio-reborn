@@ -1,0 +1,93 @@
+id = "rustudio.aurora"
+name = "Rustudio Aurora"
+appearance = "dark"
+
+[colors]
+bg = "#111522"
+panel = "#171d2d"
+panel_alt = "#242d43"
+panel_dark = "#141a29"
+menu_bar = "#0d1120"
+active_tab = "#293550"
+divider = "#34415e"
+text = "#edf3ff"
+text_dim = "#a0aec8"
+accent = "#62e6c5"
+select = "#70c9ff"
+select_bg = "#1f4560"
+hover_bg = "#29344b"
+hover_3d = "#8ce8ff"
+faint_bg = "#1a2234"
+info = "#7acbff"
+warn = "#ffd27a"
+error = "#ff8198"
+success = "#70e0aa"
+selection_text = "#ffffff"
+on_accent = "#0d2826"
+device_bar_bg = "#0d1120"
+device_pill_bg = "#242d43"
+device_pill_open_bg = "#edf3ff"
+device_frame_body = "#080b12"
+device_frame_body_grey = "#141a29"
+device_side_button = "#34415e"
+device_bezel_feature = "#1a2234"
+device_chip_bg = "#242d43"
+toast_bg = "#171d2d"
+toast_text = "#edf3ff"
+toast_action = "#62e6c5"
+toast_border = "#34415e"
+
+[metrics]
+corner_radius_window = 8
+corner_radius_widget = 6
+item_spacing = [8.0, 6.0]
+button_padding = [9.0, 5.0]
+tab_bar_height = 28.0
+dock_separator_width = 3.0
+
+[chrome]
+popup_shadow = { offset = [0, 10], blur = 22, spread = 0, color = "#030712aa" }
+window_border = "#34415e"
+control_border = "#34415e"
+hover_border = "#70c9ff"
+open_border = "#62e6c5"
+open_fill = "#24394a"
+card_rim = "#3a4b6a"
+card_divider = "#34415e"
+
+[chrome.surfaces.menu]
+horizontal = true
+colors = ["#0d1120", "#151d31"]
+bottom = "#34415e"
+
+[chrome.surfaces.ribbon]
+horizontal = true
+colors = ["#141a29", "#1b2540"]
+bottom = "#34415e"
+
+[chrome.surfaces.status]
+colors = ["#111827"]
+rim = "#293550"
+
+[chrome.surfaces.welcome]
+colors = ["#111522", "#182442", "#111522"]
+stops = [0.0, 0.54, 1.0]
+
+[chrome.surfaces.nav]
+colors = ["#141a29"]
+
+[chrome.surfaces.card]
+colors = ["#1a2336"]
+border = "#34415e"
+radius = 12
+
+[chrome.surfaces.card_hover]
+horizontal = true
+colors = ["#1c2e43", "#24334f"]
+border = "#62e6c5"
+radius = 12
+
+[chrome.surfaces.selection]
+colors = ["#213b4d"]
+border = "#62e6c5"
+radius = 8

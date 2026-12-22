@@ -92,8 +92,8 @@ pub enum OptKind {
     KeymapPreset,
 }
 
-/// Default UI theme addon id (`rustudio.studio-dark`).
-pub const DEFAULT_UI_THEME: &str = "rustudio.studio-dark";
+/// Default UI theme addon id (`rustudio.aurora`).
+pub const DEFAULT_UI_THEME: &str = "rustudio.aurora";
 /// Default script theme id (`studio-settings` = use Studio Settings colors).
 pub const DEFAULT_SCRIPT_THEME: &str = "studio-settings";
 /// Default icon pack id (`default` = bundled Tabler icons).
@@ -1936,17 +1936,17 @@ pub fn resolve_addon_choice(env: Option<&str>, saved: Option<&Value>, default: &
     default.to_string()
 }
 
-/// Active UI theme addon id (`RUSTUDIO_UI_THEME` > saved `addon_ui_theme` > `"rustudio.studio-dark"`).
+/// Active UI theme addon id (`RUSTUDIO_UI_THEME` > saved `addon_ui_theme` > `"rustudio.aurora"`).
 pub fn resolve_ui_theme(env: Option<&str>, saved: Option<&Value>) -> String {
     resolve_addon_choice(env, saved, DEFAULT_UI_THEME)
 }
 
-/// Active UI theme addon id (`RUSTUDIO_UI_THEME`, then saved, then `"rustudio.studio-dark"`).
+/// Active UI theme addon id (`RUSTUDIO_UI_THEME`, then saved, then `"rustudio.aurora"`).
 pub fn addon_ui_theme() -> String {
     resolve_ui_theme(env("RUSTUDIO_UI_THEME").as_deref(), saved("addon_ui_theme").as_ref())
 }
 
-/// Persists the chosen UI theme id (removing the key when reset to `"rustudio.studio-dark"`).
+/// Persists the chosen UI theme id (removing the key when reset to `"rustudio.aurora"`).
 pub fn set_addon_ui_theme(id: &str) {
     let t = id.trim();
     set(

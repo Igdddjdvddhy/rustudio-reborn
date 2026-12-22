@@ -1,0 +1,63 @@
+id = "rustudio.aurora"
+name = "Rustudio Aurora"
+appearance = "dark"
+
+[tokens]
+plain = "#dce8f8"
+keyword = { color = "#70c9ff", bold = true }
+bool_nil = { color = "#ffd27a", bold = true }
+type_keyword = { color = "#62e6c5", bold = true }
+global = "#8ce8ff"
+function_call = "#f3c97a"
+method_call = "#f3c97a"
+property = "#89aaff"
+self_var = { color = "#ff8198", italic = true }
+string = "#70e0aa"
+string_escape = "#ffd27a"
+number = "#c7a8ff"
+comment = { color = "#8492ac", italic = true }
+operator = "#b3c0d8"
+bracket = "#b4d6f4"
+type_annotation = "#62e6c5"
+
+[chrome]
+background = "#141a29"
+gutter_bg = "#111522"
+gutter_fg = "#71809e"
+gutter_active_fg = "#edf3ff"
+active_line_bg = "#29355066"
+indent_guide = "#34415e66"
+indent_guide_active = "#70c9ff88"
+bracket_match_bg = "#62e6c544"
+search_match_bg = "#70c9ff30"
+search_active_bg = "#ffd27a5f"
+diag_error_bg = "#ff81981a"
+diag_warn_bg = "#ffd27a14"
+diff_added = "#70e0aa"
+diff_modified = "#70c9ff"
+diff_removed = "#ff8198"
+overview_thumb = "#a0aec866"
+overview_caret = "#edf3ffd2"
+
+[autocomplete]
+menu_bg = "#141a29"
+selected_bg = "#213b4d"
+primary_text = "#edf3ff"
+secondary_text = "#a0aec8"
+selected_text = "#ffffff"
+kind_keyword = "#70c9ff"
+kind_local = "#dce8f8"
+kind_function = "#f3c97a"
+kind_method = "#8ce8ff"
+kind_property = "#89aaff"
+kind_event = "#ffd27a"
+kind_service = "#62e6c5"
+kind_class = "#c7a8ff"
+kind_enum = "#70e0aa"
+kind_enum_item = "#62e6c5"
+kind_instance = "#8ce8ff"
+kind_global = "#ff8198"
+kind_field = "#89aaff"
+kind_type = "#c7a8ff"
+kind_plugin = "#ff9ec0"
+kind_snippet = "#70e0aa"

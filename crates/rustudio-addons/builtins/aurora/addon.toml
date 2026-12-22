@@ -1,0 +1,12 @@
+schema = 1
+id = "rustudio.aurora"
+name = "Rustudio Aurora"
+version = "1.0.0"
+author = "RusTudio"
+description = "A polished deep-space palette with luminous teal and sky-blue accents."
+min_rustudio = "0.1.0"
+platforms = ["desktop", "web"]
+
+[contributes]
+ui_themes = ["themes/aurora-ui.toml"]
+script_themes = ["themes/aurora-script.toml"]

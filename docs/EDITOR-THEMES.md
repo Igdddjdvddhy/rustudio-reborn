@@ -5,6 +5,10 @@ A desktop add-on can supply a UI theme, syntax theme, font pack and icon pack in
 The examples below use a light theme called Citrus. Older builds that only
 support palettes ignore the surface finishes and command artwork.
 
+Rustudio Aurora is the default UI theme, with deep navy surfaces, soft teal and
+sky-blue accents, and roomier rounded controls. Studio Dark remains available
+from **File → Manage Addons → Appearance**.
+
 ## Try it
 
 Choose **File → Manage Addons → Import .rsaddon…**, select the enabled add-on,

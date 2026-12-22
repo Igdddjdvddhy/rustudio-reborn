@@ -1,6 +1,7 @@
 //! Bundled built-in addons embedded directly into the binary (Desktop & Web).
 
-pub const DEFAULT_UI_THEME_ID: &str = "rustudio.studio-dark";
+pub const DEFAULT_UI_THEME_ID: &str = "rustudio.aurora";
+pub const STUDIO_DARK_THEME_ID: &str = "rustudio.studio-dark";
 pub const STUDIO_LIGHT_THEME_ID: &str = "rustudio.studio-light";
 pub const HIGH_CONTRAST_THEME_ID: &str = "rustudio.high-contrast";
 pub const RETRO_2013_ADDON_ID: &str = "rustudio.retro-2013";
@@ -52,6 +53,20 @@ pub const BUILTIN_ADDONS: &[BuiltinAddon] = &[
             (
                 "themes/studio-dark-script.toml",
                 include_bytes!("../builtins/studio-dark/themes/studio-dark-script.toml"),
+            ),
+        ],
+        default_enabled: true,
+    },
+    BuiltinAddon {
+        manifest_toml: include_str!("../builtins/aurora/addon.toml"),
+        files: &[
+            (
+                "themes/aurora-ui.toml",
+                include_bytes!("../builtins/aurora/themes/aurora-ui.toml"),
+            ),
+            (
+                "themes/aurora-script.toml",
+                include_bytes!("../builtins/aurora/themes/aurora-script.toml"),
             ),
         ],
         default_enabled: true,

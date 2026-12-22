@@ -28,7 +28,7 @@ use rustudio_addons::MemoryAddonPackage;
 use rustudio_addons::validate_relative_path;
 use rustudio_addons::{
     AddonManifest, AddonRegistry, AddonSource, Appearance, ColorPickerStyleSpec,
-    DEFAULT_UI_THEME_ID, Diagnostic, DiagnosticLevel, DiscoveryConfig, FontPack,
+    DEFAULT_UI_THEME_ID, STUDIO_DARK_THEME_ID, Diagnostic, DiagnosticLevel, DiscoveryConfig, FontPack,
     ForceFieldStyleSpec, IconPack, LoadedAddon, RegisteredFontPack, RegisteredIconPack,
     RegisteredKeymap, RegisteredScriptTheme, RegisteredSnippetPack, RegisteredUiTheme, Rgba,
     STUDIO_SETTINGS_SCRIPT_THEME_ID, ScriptTheme, StudioIconSource, UiTheme, env_disables_addons,
@@ -1833,7 +1833,7 @@ icon_packs = ["icons.toml"]
     #[test]
     fn studio_dark_addon_matches_engine_default_palette_exactly() {
         let reg = AddonRegistry::discover(&DiscoveryConfig::builtins_only());
-        let dark = reg.find_ui_theme(DEFAULT_UI_THEME_ID).unwrap();
+        let dark = reg.find_ui_theme(STUDIO_DARK_THEME_ID).unwrap();
         assert_eq!(
             to_engine_palette(&dark.theme),
             UiThemePalette::studio_dark(),
@@ -1856,7 +1856,7 @@ icon_packs = ["icons.toml"]
 
         assert!(select_ui_theme(DEFAULT_UI_THEME_ID));
         assert_eq!(theme::appearance(), EngineAppearance::Dark);
-        assert_eq!(theme::palette(), UiThemePalette::studio_dark());
+        assert_eq!(theme::palette(), to_engine_palette(&active_ui_theme_entry().0));
         #[cfg(not(target_arch = "wasm32"))]
         assert_eq!(crate::plugin_host::api::theme::theme_name(), "Dark");
     }

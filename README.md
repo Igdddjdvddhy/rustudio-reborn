@@ -60,8 +60,9 @@ and GUIs, without Wine.
   materials, meshes, and terrain tuned against Studio.
 - **Plugins, Addons & Toolbox:** Studio plugins run in the editor (local or
   from the Creator Store, with two-way Roblox cloud plugin sync and Web
-  support), a built-in [Addons & Themes](docs/EDITOR-THEMES.md) system (Studio Dark/Light, Catppuccin
-  Mocha, One Dark, Rosé Pine, Monokai, High Contrast, Retro 2013, Modern &
+  support), a built-in [Addons & Themes](docs/EDITOR-THEMES.md) system
+  (Rustudio Aurora by default, Studio Dark/Light, Catppuccin Mocha, One Dark,
+  Rosé Pine, Monokai, High Contrast, Retro 2013, Modern &
   Classic Studio Icon packs, Modern Color Picker, and custom Luau/declarative
   addons), and Toolbox search for the Creator Store and your inventory.
 - **Roblox account & Team Create:** open, save and publish places (including
